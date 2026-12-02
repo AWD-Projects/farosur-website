@@ -11,7 +11,7 @@ function LinkedIn() {
 }
 
 const SOCIAL = [
-  { label: "Perfil de LinkedIn de Ruth Ramírez", href: SITE.linkedin, Icon: LinkedIn },
+  { label: "LinkedIn de Faro Sur", href: SITE.linkedin, Icon: LinkedIn },
 ];
 
 export function Contacto() {

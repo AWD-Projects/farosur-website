@@ -18,7 +18,7 @@ export const SITE = {
   /** Oficinas en CDMX: mismo número que el WhatsApp (confirmado por Ruth Ramírez, 2 nov 2026). */
   cdmxPhoneDisplay: "+52 56 1024 1928",
   cdmxPhoneIntl: "+525610241928",
-  linkedin: "https://www.linkedin.com/in/ruth-ramirez-2847ba33a",
+  linkedin: "https://www.linkedin.com/company/farosur-lab/about/",
   videoId: "T2L37nTqqhM",
 } as const;
 
